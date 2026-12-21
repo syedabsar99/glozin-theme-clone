@@ -38,7 +38,7 @@ Every section emphasizes typography, whitespace balance, micro-animations, and c
 ## Tech Stack
 
 | Layer | Technologies | Details |
-| :--- | :--- | :--- |
+|---|---|---|
 | **Structure** | Semantic HTML5 | Structured layout containers, semantic sections, accessible links |
 | **Styling** | Modern CSS3 & Bootstrap 5 | Custom CSS variables, responsive grid, flex utilities, hover overlays |
 | **Icons & Fonts** | Google Fonts & Remix Icon | Premium serif/sans typography and vector iconography |
@@ -50,6 +50,8 @@ Every section emphasizes typography, whitespace balance, micro-animations, and c
 
 ```text
 glozin-theme-clone/
+├── glozin-media/      # Theme media assets and imagery
+├── glozin.js          # Interactive UI scripts
 ├── index.html         # Complete single-page landing page layout
 ├── LICENSE            # MIT open-source license
 ├── preview.png        # High-resolution full-page showcase screenshot
@@ -64,18 +66,22 @@ glozin-theme-clone/
 No build tools or bundlers are required.
 
 ### 1. Clone the repository
+
 ```bash
 git clone https://github.com/syedabsar99/glozin-theme-clone.git
 ```
 
 ### 2. Open locally
+
 Launch `index.html` in your browser:
+
 ```bash
 cd glozin-theme-clone
 start index.html
 ```
 
 Or run via any static web server:
+
 ```bash
 npx serve .
 # or
@@ -91,8 +97,8 @@ python -m http.server 8080
 - **Education**: Bachelor of Computer Applications (BCA), Chandigarh University (8.35 SGPA)
 - **Portfolio**: [syedabsar99.github.io/portfolio](https://syedabsar99.github.io/portfolio/)
 - **GitHub**: [@syedabsar99](https://github.com/syedabsar99)
-- **LinkedIn**: [linkedin.com/in/syed-noor-ul-absar-7b6408365](https://www.linkedin.com/in/syed-noor-ul-absar-7b6408365/)
-- **Email**: syedabsar99@gmail.com
+- **LinkedIn**: [linkedin.com/in/syednoorulabsar](https://www.linkedin.com/in/syednoorulabsar/)
+- **Email**: [syedabsar99@gmail.com](mailto:syedabsar99@gmail.com)
 
 ---
 
